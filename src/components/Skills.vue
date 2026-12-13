@@ -1,10 +1,10 @@
 <template>
   <div>
       <Title titlename="SKILLS"/>
-      <div class="tabs flex justify-center mb-16">
-          <button 
-            v-for="(tab, index) in tabs" 
-            :key="index"
+      <div class="tabs flex flex-wrap justify-center mb-16">
+          <button
+            v-for="tab in tabs"
+            :key="tab"
             :class="['px-4 py-2', selectedTab === tab ? 'bg-button-base text-button-text' : 'bg-tag-background text-tag-text']"
             @click="selectedTab = tab"
           >
@@ -13,9 +13,10 @@
         </div>
 
       <div class="container flex flex-wrap gap-10">
-          <div v-for="(skill, index) in filteredSkills" :key="index">
-              <div class="flex flex-row items-center bg-icon-color p-6 w-24 h-24 lg:w-32 lg:h-32 mx-6 mb-2 rounded-lg">
-                  <img :src="skill.image" />
+          <div v-for="skill in filteredSkills" :key="skill.name">
+              <div class="flex flex-row items-center justify-center bg-icon-color p-6 w-24 h-24 lg:w-32 lg:h-32 mx-6 mb-2 rounded-lg">
+                  <img v-if="skill.image" :src="skill.image" alt="" />
+                  <span v-else class="font-bold text-tag-text" aria-hidden="true">{{ skill.badge }}</span>
               </div>
               <div class="text-center text-tag-text">{{skill.name}}</div>
           </div>
@@ -32,8 +33,8 @@ export default {
   data() {
       return {
           selectedTab: 'AI/ML',
-          tabs: ['All', 'AI/ML', 'Robotics', 'App Dev', 'DevOps & Cloud'],
-          skills: career.skills.map(skill => ({ ...skill, image: require('../assets/images/skills/' + skill.image) })),
+          tabs: ['All', ...new Set(career.skills.map(skill => skill.category))],
+          skills: career.skills.map(skill => ({ ...skill, image: skill.image ? require('../assets/images/skills/' + skill.image) : null })),
       }
   },
   computed: {

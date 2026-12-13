@@ -1,11 +1,37 @@
 {
   "schemaVersion": 1,
+  "resume": {
+    "email": "agnelfernando53@gmail.com",
+    "github": "https://github.com/agnelfernando",
+    "linkedin": "https://www.linkedin.com/in/agnel-giles-627340112/",
+    "projects": [
+      "UR3 VLA",
+      "Mindscape",
+      "Hybrid Recommender as a Service"
+    ],
+    "skills": [
+      "Python",
+      "Pytorch",
+      "XGBoost",
+      "RAG",
+      "OpenVLA",
+      "LoRA",
+      "Zephyr RTOS",
+      "Nordic nRF52840",
+      "Kotlin",
+      "Firebase / Firestore",
+      "FastAPI",
+      "ROS",
+      "Docker",
+      "AWS"
+    ]
+  },
   "profile": {
     "name": "Agnel Fernando",
     "headline": "Machine Learning Engineer",
     "educationSummary": "Master's in Artificial Intelligence",
     "location": "Chicago, USA",
-    "summary": "Hey there! I’m Agnel, an applied Machine Learning Engineer with 5+ years of software engineering experience and a Master’s degree in Artificial Intelligence from DePaul University. \nI focus on building intelligent, personalized systems that live close to real-world devices and human signals. My work sits at the intersection of machine learning, sensor data, and production software turning raw signals into adaptive, user-aware behavior. I’ve built and deployed end-to-end ML systems across wearables, biosignals, and embodied AI, working with time-series data such as EEG, activity, and physiological signals. \nMy experience includes model development, MLOps pipelines, on-device–aware inference, and scalable cloud deployment. Long term, I aim to build products that make devices smarter, more personal, and more human-centered."
+    "summary": "I’m an AI/ML engineer building applied AI for wearables and connected devices. At Ganance, I work across Zephyr firmware, the Android app, and Firebase data pipelines. I use wearable data to build adaptive step goals and generate personalized AI summaries. I also integrated an AI face scan into the app.\n\nMy broader interests are embedded systems and physical AI. I’m interested in how devices can make sense of sensor data and use it to act reliably in the real world."
   },
   "experience": [
     {
@@ -47,7 +73,7 @@
       "title": "Software Engineer, AI/ML",
       "subtitle": "Ganance",
       "date": "Nov 2025 - Present",
-      "description": "Built and maintained Ganance’s Kotlin Android companion app and developed Zephyr firmware for the Nordic nRF52840 wearable, including Bluetooth connectivity, firmware updates, and factory testing.<br><br>Migrated backend services to Firebase and built pipelines to sync and aggregate activity data from the wearable.<br><br>Developed an ML model that adapts daily step goals. Built the AI Fitness Coach summary pipeline, which turns users’ activity and health data into personalized insights. Integrated the Shen.AI SDK to collect face-scan measurements in the Android app.",
+      "description": "Built and maintained Ganance’s Kotlin Android app and developed Zephyr firmware for the Nordic nRF52840 wearable, including Bluetooth connectivity, firmware updates, and factory testing.<br><br>Migrated backend services to Firebase and built pipelines to sync and aggregate activity data from the wearable.<br><br>Developed an ML model that adapts daily step goals. Built the AI Fitness Coach summary pipeline, which turns users’ activity and health data into personalized insights. Integrated an AI face scan into the Android app to collect measurements.",
       "type": "exp",
       "link": "https://ganance.com/",
       "startMonth": "2025-11"
@@ -238,6 +264,31 @@
   ],
   "skills": [
     {
+      "name": "XGBoost",
+      "category": "AI/ML",
+      "image": "skill-xgboost.png"
+    },
+    {
+      "name": "LLM Integration",
+      "category": "AI/ML",
+      "image": "skill-llm.svg"
+    },
+    {
+      "name": "RAG",
+      "category": "AI/ML",
+      "image": "skill-rag.svg"
+    },
+    {
+      "name": "OpenVLA",
+      "category": "AI/ML",
+      "image": "openVLA.webp"
+    },
+    {
+      "name": "LoRA",
+      "category": "AI/ML",
+      "image": "skill-lora.svg"
+    },
+    {
       "name": "Python",
       "category": "AI/ML",
       "image": "python.png"
@@ -348,6 +399,40 @@
       "image": "nlp.svg"
     },
     {
+      "name": "Zephyr RTOS",
+      "category": "Embedded & Edge AI",
+      "image": "zephyr.avif",
+      "badge": "RTOS"
+    },
+    {
+      "name": "Nordic nRF52840",
+      "category": "Embedded & Edge AI",
+      "image": "nordic.webp",
+      "badge": "nRF"
+    },
+    {
+      "name": "BLE",
+      "category": "Embedded & Edge AI",
+      "image": "ble.svg",
+      "badge": "BLE"
+    },
+    {
+      "name": "MCUboot & OTA Updates",
+      "category": "Embedded & Edge AI",
+      "image": "mcu.png",
+      "badge": "OTA"
+    },
+    {
+      "name": "ESP32-S3",
+      "category": "Embedded & Edge AI",
+      "badge": "ESP"
+    },
+    {
+      "name": "TensorFlow Lite Micro",
+      "category": "Embedded & Edge AI",
+      "badge": "TFLM"
+    },
+    {
       "name": "ROS",
       "category": "Robotics",
       "image": "ros.png"
@@ -376,6 +461,31 @@
       "name": "Unitree",
       "category": "Robotics",
       "image": "unitree.png"
+    },
+    {
+      "name": "Firebase / Firestore",
+      "category": "App Dev",
+      "badge": "FB"
+    },
+    {
+      "name": "FastAPI",
+      "category": "App Dev",
+      "badge": "API"
+    },
+    {
+      "name": "Jetpack Compose",
+      "category": "App Dev",
+      "badge": "JC"
+    },
+    {
+      "name": "Room",
+      "category": "App Dev",
+      "badge": "DB"
+    },
+    {
+      "name": "WorkManager",
+      "category": "App Dev",
+      "badge": "WM"
     },
     {
       "name": "Java",

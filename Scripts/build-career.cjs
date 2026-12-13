@@ -33,7 +33,7 @@ const html = '<!doctype html>\n<html lang="en"><meta charset="utf-8"><meta name=
   escape(profile.summary) + '</p><nav><a href="../">Portfolio</a> · <a href="../resume.html">Résumé</a></nav></header>' +
   section('Work Experience', [...experience].reverse().map(entry).join('')) +
   section('Projects', projects.map(project).join('')) +
-  section('Skills', '<p>' + escape(skills.map(skill => skill.name).join(', ')) + '</p>') +
+  section('Skills', [...new Set(skills.map(skill => skill.category))].map(category => '<h3>' + escape(category) + '</h3><p>' + escape(skills.filter(skill => skill.category === category).map(skill => skill.name).join(', ')) + '</p>').join('')) +
   section('Education', [...education].reverse().map(entry).join('')) + '</main></html>\n';
 
 const output = path.resolve(__dirname, '..', 'dist', 'career');
