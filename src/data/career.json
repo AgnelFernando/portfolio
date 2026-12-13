@@ -47,7 +47,7 @@
       "title": "Software Engineer, AI/ML",
       "subtitle": "Ganance",
       "date": "Nov 2025 - Present",
-      "description": "Designed and implemented MVVM-based Android architecture to improve reliability and testability.\nUpdated backend data models with improved indexing and built Firebase serverless aggregation pipelines for wearable fitness data.",
+      "description": "Built and maintained Ganance’s Kotlin Android companion app and developed Zephyr firmware for the Nordic nRF52840 wearable, including Bluetooth connectivity, firmware updates, and factory testing.<br><br>Migrated backend services to Firebase and built pipelines to sync and aggregate activity data from the wearable.<br><br>Developed an ML model that adapts daily step goals. Built the AI Fitness Coach summary pipeline, which turns users’ activity and health data into personalized insights. Integrated the Shen.AI SDK to collect face-scan measurements in the Android app.",
       "type": "exp",
       "link": "https://ganance.com/",
       "startMonth": "2025-11"
