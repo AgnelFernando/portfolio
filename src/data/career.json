@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "name": "Agnel Fernando",
+    "headline": "Machine Learning Engineer",
+    "educationSummary": "Master's in Artificial Intelligence",
+    "location": "Chicago, USA",
+    "summary": "Hey there! I’m Agnel, an applied Machine Learning Engineer with 5+ years of software engineering experience and a Master’s degree in Artificial Intelligence from DePaul University. \nI focus on building intelligent, personalized systems that live close to real-world devices and human signals. My work sits at the intersection of machine learning, sensor data, and production software turning raw signals into adaptive, user-aware behavior. I’ve built and deployed end-to-end ML systems across wearables, biosignals, and embodied AI, working with time-series data such as EEG, activity, and physiological signals. \nMy experience includes model development, MLOps pipelines, on-device–aware inference, and scalable cloud deployment. Long term, I aim to build products that make devices smarter, more personal, and more human-centered."
+  },
+  "experience": [
+    {
+      "title": "Zoho",
+      "subtitle": "Software Engineer Intern",
+      "date": "Jan 2019 - Mar 2019",
+      "description": "I worked on the Zoho Creator app which uses java struts framework and ReactJs.",
+      "type": "exp",
+      "link": "https://www.zoho.com/",
+      "startMonth": "2019-01"
+    },
+    {
+      "title": "Pentabay",
+      "subtitle": "Senior Software Engineer",
+      "date": "Apr 2019 - May 2020",
+      "description": "<b>Sprout Financial</b>:<br> Led a team of 5 in developing a \n              financial management web app. It's built on Spring Boot for the API and Angular for the front end, hosted on AWS servers in the USA. \n              The app connects with users' bank accounts via Plaid, updating transactions on Plaid webhooks. Features include budgeting, wallet, emotional tracking, bills, and notifications.<br> \n              <b>Naqdina payment services</b>: <br>Converted 11 microservices from Java Struts to Spring Boot, focusing on the authentication microservice.",
+      "type": "exp",
+      "link": "https://pentabay.com/",
+      "startMonth": "2019-04"
+    },
+    {
+      "title": "Petnion",
+      "subtitle": "CEO/CTO",
+      "date": "Aug 2020 - Jan 2022",
+      "description": "I started my own company, a social media application for connecting pets, pet lovers, and people who love pets. I developed, managed, hosted, and marketed these applications.\n              <br><b>Web Application</b>:<br>\n                A social media platform for sharing document-type posts with images and markdown text. Built with Vue.js, ProseMirror, Spring Boot, Ejabberd, and MySQL, and hosted on AWS. Users can create personal and page accounts, form mutual friendships, and follow page accounts.\n              <br><b>Android Application</b>:<br>\n              A social media app for sharing images and videos. Developed in Kotlin with a Spring Boot backend, video processing handled by Fastapi, Celery, Python, and FFmpeg, and chat by Go (Tinode). Hosted on AWS and available on the Google Play Store. Users can maintain profiles, create multiple pet profiles, and follow other users and pets.",
+      "type": "exp",
+      "startMonth": "2020-08"
+    },
+    {
+      "title": "Bazaarvoice",
+      "subtitle": "Senior Software Engineer",
+      "date": "May 2022 - Aug 2023",
+      "description": "I worked on the applications and services that enabled customers to configure the software they purchased from Bazaarvoice.<br>\n                  <ul style=\"list-style: inside;\"\">\n                    <li>Significantly improved the performance of an application, cutting its load time in half.</li>\n                    <li>Participated in training and integrating Review Coach AI into the existing product. Review Coach is a generative AI that helps customers write better reviews.</li>\n                    <li>Took on a leadership role by mentoring a team of six, overseeing software development, bug fixing, and testing.</li>\n                    <li>Transformed monolithic applications into a server-client architecture.</li>\n                  </ul>",
+      "type": "exp",
+      "link": "https://www.bazaarvoice.com/",
+      "startMonth": "2022-05"
+    },
+    {
+      "title": "Software Engineer, AI/ML",
+      "subtitle": "Ganance",
+      "date": "Nov 2025 - Present",
+      "description": "Designed and implemented MVVM-based Android architecture to improve reliability and testability.\nUpdated backend data models with improved indexing and built Firebase serverless aggregation pipelines for wearable fitness data.",
+      "type": "exp",
+      "link": "https://ganance.com/",
+      "startMonth": "2025-11"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Hybrid Recommender as a Service",
+      "link": "https://github.com/AgnelFernando/HybridRecommender",
+      "image": "recsys.gif",
+      "description": "End-to-end recommendation system combining collaborative filtering (ALS) and content-based methods, with MLOps practices for model training, evaluation, and deployment.",
+      "technologies": [
+        "Python",
+        "ALS",
+        "scikit-learn",
+        "Pandas",
+        "MLflow",
+        "DVC",
+        "FastAPI",
+        "Docker"
+      ]
+    },
+    {
+      "name": "UR3 VLA",
+      "link": "https://github.com/AgnelFernando/ur3-vla",
+      "image": "ur3vla.gif",
+      "description": "Fine-tuned an Open-VLA (Vision Language Action) model to operate a UR3 robot arm.",
+      "technologies": [
+        "Pytorch",
+        "Python",
+        "Imitation Learning",
+        "Deep Learning",
+        "VLA"
+      ]
+    },
+    {
+      "name": "Breakout",
+      "link": "https://github.com/agnelfernando/DRL-games",
+      "image": "breakout.gif",
+      "description": "Play the Atari Breakout game using a Deep Q-Network (DQN)",
+      "technologies": [
+        "Pytorch",
+        "Python",
+        "Reinforcement Learning",
+        "Deep Learning",
+        "DQN"
+      ]
+    },
+    {
+      "name": "Highway",
+      "link": "https://drive.google.com/drive/folders/1lAv6WS1goKB9HQl82YZREe036h_d1RVM?usp=sharing",
+      "image": "highway.gif",
+      "description": "Train an agent to navigate optimally in a highway environment using DQN, PPO, and A2C to achieve optimal performance.",
+      "technologies": [
+        "Pytorch",
+        "Python",
+        "Reinforcement Learning",
+        "Deep Learning",
+        "PPO",
+        "A2C",
+        "DQN"
+      ]
+    },
+    {
+      "name": "Mindscape",
+      "image": "neurobrush.gif",
+      "description": "A brain-controlled art system that uses Emotiv BCI to command a UR3 robotic arm for drawing and painting. Trained ML models to interpret EEG signals into drawing commands.",
+      "technologies": [
+        "BCI",
+        "EEG",
+        "ML",
+        "Pytorch",
+        "Python"
+      ]
+    },
+    {
+      "name": "Mountain Climping",
+      "link": "https://github.com/agnelfernando/DRL-games",
+      "image": "mountain_car.gif",
+      "description": "Play the Mountain Climbing game using Hindsight Experience Replay (HER) and Deep Q-Network (DQN)",
+      "technologies": [
+        "Pytorch",
+        "Python",
+        "Reinforcement Learning",
+        "Deep Learning",
+        "DQN",
+        "HER"
+      ]
+    },
+    {
+      "name": "Pick and Place using Robot Arm in Isaac Sim",
+      "image": "pickandplace.gif",
+      "description": "Implemented a pick-and-place task using a robotic arm in NVIDIA Isaac Sim",
+      "technologies": [
+        "Isaac Sim",
+        "Python",
+        "ROS",
+        "Docker",
+        "Reinforcement Learning",
+        "FoundationPose",
+        "Synthetic DETR"
+      ]
+    },
+    {
+      "name": "Cerberus",
+      "image": "cerberus.gif",
+      "description": "A robot dog equipped with camera, sensors, and intelligence to autonomously patrol and detect unusual activities.",
+      "technologies": [
+        "Nav2",
+        "Ros2",
+        "SLAM",
+        "YOLOv8",
+        "Python"
+      ]
+    },
+    {
+      "name": "Trajectory Following",
+      "link": "https://github.com/agnelfernando/TrajectoryFollowing",
+      "image": "tf.png",
+      "description": "Trajectory Following Robot use deep reinforcement learning",
+      "technologies": [
+        "Pytorch",
+        "Python",
+        "Reinforcement Learning",
+        "Deep Learning",
+        "ROS",
+        "Gazebo"
+      ]
+    },
+    {
+      "name": "Seed Image Classification",
+      "link": "https://github.com/agnelfernando/FGVC",
+      "image": "seeds.png",
+      "description": "Fine-Grained Image Classification for Seed Images",
+      "technologies": [
+        "Pytorch",
+        "Python",
+        "Computer Vision"
+      ]
+    },
+    {
+      "name": "Dash Video Converter",
+      "link": "https://github.com/AgnelFernando/dash-video-converter",
+      "image": "dash.png",
+      "description": "A Python-based server application that automates the conversion of input videos into MPEG-DASH format using FFmpeg and Shaka Packager",
+      "technologies": [
+        "Docker",
+        "Python",
+        "FFMPG",
+        "AWS"
+      ]
+    },
+    {
+      "name": "Goal Master",
+      "link": "https://github.com/AgnelFernando/goal-master",
+      "image": "goalmaster.gif",
+      "description": "A Kotlin-based Android app for setting, managing, and tracking personal or professional goals with customizable tasks and daily planning",
+      "technologies": [
+        "Kotlin",
+        "Android",
+        "Room DB",
+        "MVVM"
+      ]
+    },
+    {
+      "name": "Student Dropout Prediction",
+      "link": "https://github.com/agnelfernando/StudentDropoutML",
+      "image": "dropout.jpeg",
+      "description": "The machine learning model will predict whether a student will drop out of the course based on the given data.",
+      "technologies": [
+        "Scikit-learn",
+        "Python",
+        "Jupyter"
+      ]
+    },
+    {
+      "name": "CycleGan",
+      "link": "https://github.com/agnelfernando/CycleGan",
+      "image": "cycleGan.png",
+      "description": "Implementation of CycleGan in Pytorch",
+      "technologies": [
+        "Pytorch",
+        "Python",
+        "Computer Vision",
+        "Generative Model"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python",
+      "category": "AI/ML",
+      "image": "python.png"
+    },
+    {
+      "name": "Pytorch",
+      "category": "AI/ML",
+      "image": "pytorch.svg"
+    },
+    {
+      "name": "Tensorflow",
+      "category": "AI/ML",
+      "image": "tensorflow.png"
+    },
+    {
+      "name": "DVC",
+      "category": "AI/ML",
+      "image": "dvc.png"
+    },
+    {
+      "name": "MLflow",
+      "category": "AI/ML",
+      "image": "mlflow.png"
+    },
+    {
+      "name": "Weights & Biases",
+      "category": "AI/ML",
+      "image": "wandb.png"
+    },
+    {
+      "name": "Great Expectations",
+      "category": "AI/ML",
+      "image": "ge.png"
+    },
+    {
+      "name": "AWS Sagemaker",
+      "category": "AI/ML",
+      "image": "sagemaker.png"
+    },
+    {
+      "name": "Jupyter",
+      "category": "AI/ML",
+      "image": "jupyter.png"
+    },
+    {
+      "name": "NumPy",
+      "category": "AI/ML",
+      "image": "numpy.png"
+    },
+    {
+      "name": "Pandas",
+      "category": "AI/ML",
+      "image": "pandas.png"
+    },
+    {
+      "name": "Matplotlib",
+      "category": "AI/ML",
+      "image": "matplotlib.png"
+    },
+    {
+      "name": "Seaborn",
+      "category": "AI/ML",
+      "image": "seaborn.webp"
+    },
+    {
+      "name": "SciPy",
+      "category": "AI/ML",
+      "image": "scipy.png"
+    },
+    {
+      "name": "Scikit-learn",
+      "category": "AI/ML",
+      "image": "scikit_learn.png"
+    },
+    {
+      "name": "TorchVision",
+      "category": "AI/ML",
+      "image": "torchvision.png"
+    },
+    {
+      "name": "OpenCV",
+      "category": "AI/ML",
+      "image": "opencv.png"
+    },
+    {
+      "name": "Computer Vision",
+      "category": "AI/ML",
+      "image": "computer_vision.svg"
+    },
+    {
+      "name": "Object Detection",
+      "category": "AI/ML",
+      "image": "object_detection.svg"
+    },
+    {
+      "name": "Generative Models",
+      "category": "AI/ML",
+      "image": "generative-models.svg"
+    },
+    {
+      "name": "Deep RL",
+      "category": "AI/ML",
+      "image": "rl.svg"
+    },
+    {
+      "name": "NLP",
+      "category": "AI/ML",
+      "image": "nlp.svg"
+    },
+    {
+      "name": "ROS",
+      "category": "Robotics",
+      "image": "ros.png"
+    },
+    {
+      "name": "Gazebo",
+      "category": "Robotics",
+      "image": "gazebo.png"
+    },
+    {
+      "name": "Unity",
+      "category": "Robotics",
+      "image": "unity.png"
+    },
+    {
+      "name": "UR3",
+      "category": "Robotics",
+      "image": "ur3.webp"
+    },
+    {
+      "name": "JetBot",
+      "category": "Robotics",
+      "image": "jetbot.jpg"
+    },
+    {
+      "name": "Unitree",
+      "category": "Robotics",
+      "image": "unitree.png"
+    },
+    {
+      "name": "Java",
+      "category": "App Dev",
+      "image": "java.svg"
+    },
+    {
+      "name": "JavaScript",
+      "category": "App Dev",
+      "image": "javascript.png"
+    },
+    {
+      "name": "HTML",
+      "category": "App Dev",
+      "image": "html.png"
+    },
+    {
+      "name": "CSS",
+      "category": "App Dev",
+      "image": "css.png"
+    },
+    {
+      "name": "Spring Boot",
+      "category": "App Dev",
+      "image": "springboot.png"
+    },
+    {
+      "name": "Microservice",
+      "category": "App Dev",
+      "image": "microservice.svg"
+    },
+    {
+      "name": "Hibernate",
+      "category": "App Dev",
+      "image": "hibernate.png"
+    },
+    {
+      "name": "Vue JS",
+      "category": "App Dev",
+      "image": "vue.png"
+    },
+    {
+      "name": "Angular",
+      "category": "App Dev",
+      "image": "angular.png"
+    },
+    {
+      "name": "MySQL",
+      "category": "App Dev",
+      "image": "mysql.png"
+    },
+    {
+      "name": "Dynamo DB",
+      "category": "App Dev",
+      "image": "dynamodb.png"
+    },
+    {
+      "name": "Kotlin",
+      "category": "App Dev",
+      "image": "kotlin.png"
+    },
+    {
+      "name": "Android",
+      "category": "App Dev",
+      "image": "android.png"
+    },
+    {
+      "name": "Docker",
+      "category": "DevOps & Cloud",
+      "image": "docker.png"
+    },
+    {
+      "name": "AWS",
+      "category": "DevOps & Cloud",
+      "image": "aws.png"
+    },
+    {
+      "name": "Azure",
+      "category": "DevOps & Cloud",
+      "image": "azure.svg"
+    },
+    {
+      "name": "Linux",
+      "category": "Others",
+      "image": "linux.png"
+    },
+    {
+      "name": "Ubunutu",
+      "category": "Others",
+      "image": "ubuntu.png"
+    }
+  ],
+  "education": [
+    {
+      "title": "National Engineering college",
+      "subtitle": "Bachelor of Engineering",
+      "date": "Jun 2013 - Apr 2017",
+      "description": "Completed Bachelor of Engineering in Mechanical Engineering",
+      "type": "edu",
+      "link": "https://nec.edu.in/",
+      "startMonth": "2013-06"
+    },
+    {
+      "title": "Depaul University",
+      "subtitle": "MS in Artificial Intelligence",
+      "date": "Aug 2023 - June 2025",
+      "description": "Completed my Master's degree in Artificial Intelligence, with a 3.8 GPA.",
+      "type": "edu",
+      "link": "https://www.depaul.edu/",
+      "startMonth": "2023-08"
+    }
+  ]
+}

@@ -4,10 +4,7 @@
           <div><h4 class="text-3xl mb-2 text-text-title">{{$t('ContactMe')}}:</h4></div>
           <hr class="mb-2">
           <div class="flex space-x-1 my-3 text-text-body xl:tracking-tight text-sm lg:text-base">
-              <h6 class="font-semibold">{{$t('Phone')}}: </h6><a class="hover:text-text-hover" href="tel:+17798045404"> {{$t('PhoneNumber')}}</a>
-          </div>
-          <div class="flex space-x-1 my-3 text-text-body xl:tracking-tight text-sm lg:text-base">
-              <h6 class="font-semibold">{{$t('Email')}}: </h6><a class="hover:text-text-hover" href="mailto:gilesagnel@gmail.com">gilesagnel@gmail.com</a>
+              <h6 class="font-semibold">{{$t('Email')}}: </h6><a class="hover:text-text-hover" href="mailto:agnelfernando53@gmail.com">agnelfernando53@gmail.com</a>
           </div>
       </div>
       <div>

@@ -1,10 +1,18 @@
 import Vue from 'vue';
 import VueI18n from 'vue-i18n';
+import en from './en.json';
+import { profile } from '../data/career.json';
 
 Vue.use(VueI18n);
 
 const messages = {
-    'en': require('./en.json')
+    en: {
+        ...en,
+        myName: profile.name,
+        job: profile.headline,
+        location: profile.location,
+        education: profile.educationSummary
+    }
 };
 
 const i18n = new VueI18n({

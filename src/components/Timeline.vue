@@ -41,6 +41,8 @@
 </template>
 
 <script>
+import career from '../data/career.json';
+
 import Title from './Title.vue';
 
 export default {
@@ -49,36 +51,7 @@ export default {
   data() {
     return {
       expanded: false,
-      events: [
-        { title: 'National Engineering college', subtitle: 'Bachelor of Engineering', date: 'Jun 2013 - Apr 2017', description: 'Completed Bachelor of Engineering in Mechanical Engineering', type: 'edu', link: "https://nec.edu.in/" },
-        { title: 'Zoho', subtitle: 'Software Engineer Intern', date: 'Jan 2019 - Mar 2019', description: 'I worked on the Zoho Creator app which uses java struts framework and ReactJs.', type: 'exp', link: "https://www.zoho.com/" },
-        {
-          title: 'Pentabay', subtitle: 'Senior Software Engineer', date: 'Apr 2019 - May 2020', description: `<b>Sprout Financial</b>:<br> Led a team of 5 in developing a 
-              financial management web app. It's built on Spring Boot for the API and Angular for the front end, hosted on AWS servers in the USA. 
-              The app connects with users' bank accounts via Plaid, updating transactions on Plaid webhooks. Features include budgeting, wallet, emotional tracking, bills, and notifications.<br> 
-              <b>Naqdina payment services</b>: <br>Converted 11 microservices from Java Struts to Spring Boot, focusing on the authentication microservice.`, type: 'exp', link: "https://pentabay.com/"
-        },
-        {
-          title: 'Petnion', subtitle: 'CEO/CTO', date: 'Aug 2020 - Jan 2022', description: `I started my own company, a social media application for connecting pets, pet lovers, and people who love pets. I developed, managed, hosted, and marketed these applications.
-              <br><b>Web Application</b>:<br>
-                A social media platform for sharing document-type posts with images and markdown text. Built with Vue.js, ProseMirror, Spring Boot, Ejabberd, and MySQL, and hosted on AWS. Users can create personal and page accounts, form mutual friendships, and follow page accounts.
-              <br><b>Android Application</b>:<br>
-              A social media app for sharing images and videos. Developed in Kotlin with a Spring Boot backend, video processing handled by Fastapi, Celery, Python, and FFmpeg, and chat by Go (Tinode). Hosted on AWS and available on the Google Play Store. Users can maintain profiles, create multiple pet profiles, and follow other users and pets.`, type: 'exp'
-        },
-        {
-          title: 'Bazaarvoice', subtitle: 'Senior Software Engineer', date: 'May 2022 - Aug 2023',
-          description: `I worked on the applications and services that enabled customers to configure the software they purchased from Bazaarvoice.<br>
-                  <ul style="list-style: inside;"">
-                    <li>Significantly improved the performance of an application, cutting its load time in half.</li>
-                    <li>Participated in training and integrating Review Coach AI into the existing product. Review Coach is a generative AI that helps customers write better reviews.</li>
-                    <li>Took on a leadership role by mentoring a team of six, overseeing software development, bug fixing, and testing.</li>
-                    <li>Transformed monolithic applications into a server-client architecture.</li>
-                  </ul>`, type: 'exp', link: "https://www.bazaarvoice.com/"
-        },
-        { title: 'Depaul University', subtitle: 'MS in Artificial Intelligence', date: 'Aug 2023 - June 2025', description: `Completed my Master's degree in Artificial Intelligence, with a 3.8 GPA.`, type: 'edu', link: "https://www.depaul.edu/" },
-        { title: 'Software Engineer, AI/ML', subtitle: 'Ganance', date: 'Nov 2025 - Present', description: `Designed and implemented MVVM-based Android architecture to improve reliability and testability.
-Updated backend data models with improved indexing and built Firebase serverless aggregation pipelines for wearable fitness data.`, type: 'exp', link: "https://ganance.com/" }
-      ].reverse(),
+      events: [...career.experience, ...career.education].sort((a, b) => b.startMonth.localeCompare(a.startMonth)),
     };
   },
   methods: {

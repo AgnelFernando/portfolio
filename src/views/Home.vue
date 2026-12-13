@@ -66,6 +66,7 @@
 
 
 <script>
+import career from '../data/career.json';
 import { mapGetters } from 'vuex'
 import VLinks from '../components/links.vue'
 import Skills from '../components/Skills.vue'
@@ -79,16 +80,7 @@ export default {
   data() {
     return {
       dataTimeline: [],
-      aboutMe: "Hey there! I’m Agnel — an applied Machine Learning Engineer with 5+ years of "+
-      "software engineering experience and a Master’s degree in Artificial Intelligence from "+
-      "DePaul University. \nI focus on building intelligent, personalized systems that live "+
-      "close to real-world devices and human signals. My work sits at the intersection of "+
-      "machine learning, sensor data, and production software turning raw signals into adaptive, "+
-      "user-aware behavior. I’ve built and deployed end-to-end ML systems across wearables, "+
-      "biosignals, and embodied AI, working with time-series data such as EEG, activity, and "+
-      "physiological signals. \nMy experience includes model development, MLOps pipelines, "+
-      "on-device–aware inference, and scalable cloud deployment. Long term, I aim to build products that make devices smarter, "+
-      "more personal, and more human-centered."
+      aboutMe: career.profile.summary
     };
   },
   computed: {
