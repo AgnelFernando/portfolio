@@ -16,7 +16,7 @@
           <div v-for="skill in filteredSkills" :key="skill.name">
               <div class="flex flex-row items-center justify-center bg-icon-color p-6 w-24 h-24 lg:w-32 lg:h-32 mx-6 mb-2 rounded-lg">
                   <img v-if="skill.image" :src="skill.image" alt="" />
-                  <span v-else class="font-bold text-tag-text" aria-hidden="true">{{ skill.badge }}</span>
+                  <span v-else class="font-bold" style="color: #3b2475" aria-hidden="true">{{ skill.badge }}</span>
               </div>
               <div class="text-center text-tag-text">{{skill.name}}</div>
           </div>

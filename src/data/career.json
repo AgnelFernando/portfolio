@@ -80,6 +80,7 @@
     }
   ],
   "projects": [
+    {"name": "TinyTSLM (In Progress)", "image": "tinytslm.svg", "description": "Researching time-series language models through an in-progress prototype with a sensor encoder and classifier. Exploring time-series patching, positional encoding, multimodal projection and fusion, and PyTorch datasets.", "technologies": ["Python", "PyTorch", "Time-Series Language Models"]},
     {
       "name": "Hybrid Recommender as a Service",
       "link": "https://github.com/AgnelFernando/HybridRecommender",
@@ -263,6 +264,7 @@
     }
   ],
   "skills": [
+    {"name": "Time-series patching", "category": "AI/ML", "badge": "PATCH"}, {"name": "PatchTST", "category": "AI/ML", "badge": "PTST"}, {"name": "Positional encoding", "category": "AI/ML", "badge": "POS"}, {"name": "Multimodal fusion", "category": "AI/ML", "badge": "FUSION"}, {"name": "PyTorch datasets", "category": "AI/ML", "badge": "DATA"},
     {
       "name": "XGBoost",
       "category": "AI/ML",
