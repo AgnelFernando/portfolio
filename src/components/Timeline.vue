@@ -1,11 +1,11 @@
 <template>
-  <div class="flex container px-36 py-8 flex-col">
+  <div class="flex px-4 md:px-8 xl:px-36 flex-col">
     <Title titlename="Experiences" />
-    <div class="relative flex flex-col container">
-      <div class="absolute border-accent border-2 h-full left-1/2"></div>
+    <div class="relative flex flex-col">
+      <div class="hidden md:block absolute border-accent border-2 h-full left-1/2"></div>
       <transition-group name="expand" tag="div">
         <div v-for="event in expanded ? events : events.slice(0, 2)" :key="event.title"
-          :class="['flex my-5', isExp(event) ? 'flex-row' : 'flex-row-reverse']">
+          :class="['flex flex-col-reverse my-5', isExp(event) ? 'md:flex-row' : 'md:flex-row-reverse']">
           <div class="p-4 bg-card-background rounded-lg hover:shadow-lg w-45p text-card-body">
             <h3 class="text-lg text-card-title">{{ event.title }}
               <a v-if="event.link" :href="event.link" target="_blank">
@@ -15,10 +15,10 @@
             <h4 class="text-md">{{ event.subtitle }}</h4>
             <div class="mt-2" v-html="event.description"></div>
           </div>
-          <div class="flex w-10p justify-center z-10 ml-1">
+          <div class="hidden md:flex w-10p justify-center z-10 ml-1">
             <div class="p-1.5 bg-accent2 rounded-full border-border border-m h-1 w-1 self-center" />
           </div>
-          <div :class="['text-sm text-text-title self-center w-45p', isExp(event) ? 'text-left' : 'text-right']">
+          <div :class="['text-sm text-text-title mb-2 md:mb-0 md:self-center w-45p', isExp(event) ? 'text-left' : 'md:text-right']">
             {{ event.date }}
           </div>
         </div>
@@ -63,12 +63,9 @@ export default {
 </script>
 
 <style scoped>
-.w-10p {
-  width: 10%;
-}
-
-.w-45p {
-  width: 45%;
+@media (min-width: 768px) {
+  .w-10p { width: 10%; }
+  .w-45p { width: 45%; }
 }
 
 .border-m {

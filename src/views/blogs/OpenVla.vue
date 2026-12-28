@@ -1,10 +1,10 @@
 <template>
     <div class="flex flex-col min-h-screen bg-white ">
         <!-- Blog Header -->
-        <header class="flex bg-cover bg-center h-96" :style="{ backgroundImage: `url(${HeaderImg})` }">
-            <div class="bg-black bg-opacity-60 w-full h-full flex items-center justify-center">
+        <header class="flex bg-cover bg-center" :style="{ backgroundImage: `url(${HeaderImg})` }">
+            <div class="bg-black bg-opacity-60 w-full py-12 md:py-20 flex items-center justify-center">
                 <div class="text-center px-4">
-                    <h1 class="text-4xl md:text-5xl font-bold text-white px-44">Lessons from Controlling a UR3 Robot
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white max-w-3xl mx-auto">Lessons from Controlling a UR3 Robot
                         with Open VLA</h1>
                     <p class="mt-4 text-lg text-gray-300">Exploring Vision-Language-Action Models for Real-World Robot
                         Manipulation</p>
@@ -14,7 +14,7 @@
         </header>
 
         <!-- Post Content -->
-        <main class="max-w-3xl mx-auto px-4 py-12">
+        <main class="w-full max-w-3xl mx-auto px-4 py-12">
             <article class="prose lg:prose-md">
                 <h2>Introduction</h2>
                 <p>I recently experimented with OpenVLA (Vision-Language-Action),

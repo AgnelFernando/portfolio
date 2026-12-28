@@ -1,17 +1,17 @@
 import Vue from 'vue';
 import VueI18n from 'vue-i18n';
 import en from './en.json';
-import { profile } from '../data/career.json';
+import career from '../data/career.json';
 
 Vue.use(VueI18n);
 
 const messages = {
     en: {
         ...en,
-        myName: profile.name,
-        job: profile.headline,
-        location: profile.location,
-        education: profile.educationSummary
+        myName: career.profile.name,
+        job: career.profile.headline,
+        location: career.profile.location,
+        education: career.profile.educationSummary
     }
 };
 

@@ -1,10 +1,10 @@
 <template>
     <div>
         <Title titlename="Projects" />
-        <div class="flex flex-wrap justify-around container">
+        <div class="flex flex-wrap justify-around px-4 gap-6">
             <div v-for="(project, index) in projects" :key="index" @click="openProject(project.link)" :class="[
-                'm-3 rounded-lg border overflow-hidden bg-card-background border-border shadow-lg w-96 flex flex-col h-full transition-transform duration-200 ease-in-out cursor-default',
-                project.link ? 'transform hover:shadow-2xl hover:scale-105' : '']">
+                'min-w-0 rounded-lg border overflow-hidden bg-card-background border-border shadow-lg w-full max-w-sm flex flex-col h-full transition-transform duration-200 ease-in-out cursor-default',
+                project.link ? 'transform hover:shadow-2xl lg:hover:scale-105' : '']">
 
                 <!-- Project Image -->
                 <div class="w-full relative" :class="project.name.toLowerCase().replace(/\s+/g, '-')">

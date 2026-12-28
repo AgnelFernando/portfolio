@@ -1,14 +1,14 @@
 <template>
     <div>
         <Title titlename="Blogs" />
-        <div class="flex flex-wrap justify-around container">
+        <div class="flex flex-wrap justify-around px-4 gap-6">
             <div v-for="(blog, index) in blogs" :key="index" @click="openBlog(blog.link)" :class="[
-                'm-3 rounded-lg border overflow-hidden bg-card-background border-border shadow-lg w-1/3 h-full flex flex-col transition-transform duration-200 ease-in-out cursor-default',
-                blog.link ? 'transform hover:shadow-2xl hover:scale-105' : '']">
+                'min-w-0 rounded-lg border overflow-hidden bg-card-background border-border shadow-lg w-full max-w-sm h-full flex flex-col transition-transform duration-200 ease-in-out cursor-default',
+                blog.link ? 'transform hover:shadow-2xl lg:hover:scale-105' : '']">
 
                 <!-- blog Image -->
-                <div class="w-full h-64 relative">
-                    <img :src="blog.image" alt="blog Image" class="w-full h-full object-inherent">
+                <div class="w-full h-48 sm:h-64 relative">
+                    <img :src="blog.image" alt="blog Image" class="w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-transparent to-overlay"></div>
                 </div>
 

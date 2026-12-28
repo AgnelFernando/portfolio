@@ -1,4 +1,3 @@
-const colors = require('tailwindcss/colors')
 const customColors = require('./tailwind.colors.js');
 
 module.exports = {

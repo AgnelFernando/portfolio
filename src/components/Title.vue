@@ -1,6 +1,6 @@
 <template>
-    <div class="section-title flex flex-col mb-16">
-        <div class="text-center text-text-title text-5xl font-bold">
+    <div class="section-title flex flex-col mb-8 lg:mb-16">
+        <div class="text-center text-text-title text-3xl sm:text-5xl font-bold">
             {{ titlename }}
         </div>
         <div class="flex justify-center mt-4">

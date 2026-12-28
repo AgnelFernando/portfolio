@@ -1,6 +1,6 @@
 <template class="dark font-sans">
-  <div id="app" class="min-h-screen bg-contain bg-center overflow-y-auto" :style="{ backgroundImage: `url(${bgImage})` }">
-    <div class="container mx-auto pt-1 w-full max-width=100%">
+  <div id="app" class="min-h-screen bg-contain bg-center" :style="{ backgroundImage: `url(${bgImage})` }">
+    <div class="container mx-auto pt-1 w-full break-words">
       <router-view />
     </div>
     <v-footer/>

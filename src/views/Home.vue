@@ -1,63 +1,40 @@
 <template>
   <div>
-    <section id="home"
-      class="flex flex-col-reverse md:flex-row justify-left xl:space-x-54 lg:space-x-34 sm:space-x-12 xl:p-8 xl:pt-1 pt-1 mx-auto mb-10">
-      <div class="w-100% flex m-12 mt-4 p-8 rounded-3xl bg-container-background container-shadow">
-        <div class="w-2/3 flex flex-col space-y-4 pr-20">
-          <div class="mt-4 xl:mt-0">
-            <h2 class="3xl:text-2xl text-container-title">
-              <span class="lg:text-5xl tracking-normal font-bold">{{ $t('myName') }}</span>
-            </h2>
-          </div>
-          <div>
-            <h3 class="text-container-subtitle text-opacity-80 text-3xl 2xl:text-6xl tracking-normal focus-in-expand ">{{ $t('job') }}</h3>
-          </div>
-          <div>
-            <h5 class="text-container-subtitle text-opacity-70 text-xl 2xl:text-3xl tracking-normal focus-in-expand ">{{ $t('education') }}</h5>
-          </div>
-          <div>
-            <p
-              class="text-sm lg:text-base leading-loose tracking-relaxed lg:leading-loose lg:tracking-relaxed text-container-subtitle text-opacity-60 whitespace-pre-line">
-              Location: {{ $t('location') }}</p>
-          </div>
-          <div>
-            <p
-              class="text-sm lg:text-base leading-loose tracking-relaxed lg:leading-loose lg:tracking-relaxed text-container-body text-opacity-50 whitespace-pre-line">
-              {{ aboutMe}}</p>
-          </div>
+    <section id="home" class="mx-4 mt-4 lg:mx-12">
+      <div class="grid gap-5 md:grid-cols-3 md:gap-8 p-5 sm:p-8 rounded-3xl bg-container-background container-shadow">
+        <div class="md:col-span-2 text-center md:text-left space-y-2 md:space-y-4">
+          <h1 class="text-3xl lg:text-5xl font-bold text-container-title">{{ $t('myName') }}</h1>
+          <h2 class="text-xl sm:text-2xl lg:text-3xl text-container-subtitle focus-in-expand">{{ $t('job') }}</h2>
+          <p class="text-base lg:text-xl text-container-subtitle">{{ $t('education') }}</p>
+          <p class="text-sm lg:text-base text-container-body">{{ $t('location') }}</p>
         </div>
-        <div class="w-2/5 h-100% flex flex-col">
-          <div class="flex w-100% h-3/5 m-4">
-            <img class="rounded-3xl" src="../assets/agnel.jpg" alt="Agnel" />
-          </div>
-          <div class="flex flex flex-col mt-8">
-            <a href="/resume.html" target="_blank"
-              class="text-xs text-container-body lg:text-base bg-transparent 2xl:w-1/3 font-semibold uppercase text-center hover:bg-accent hover:text-button-text py-2 px-8 border border-border hover:border-transparent rounded mx-20">
-              {{ $t('seeResume') }}
-            </a>
-
-            <!-- Social media icons -->
-            <v-links />
-          </div>
+        <div class="md:row-span-2 flex flex-col items-center">
+          <img class="w-36 h-36 sm:w-48 sm:h-48 md:w-full md:h-auto object-cover rounded-3xl"
+            src="../assets/agnel.jpg" alt="Agnel Fernando" />
+          <a href="/resume.html" target="_blank"
+            class="mt-5 text-sm text-container-title font-semibold uppercase text-center hover:bg-accent hover:text-button-text py-3 px-4 border border-border rounded">
+            {{ $t('seeResume') }}
+          </a>
+          <v-links />
         </div>
+        <p class="md:col-span-2 leading-relaxed lg:leading-loose text-container-body whitespace-pre-line">{{ aboutMe }}</p>
       </div>
     </section>
 
-
     <!-- Skills Section -->
-    <section id="skills" class="my-32">
+    <section id="skills" class="my-16 lg:my-32">
       <Skills />
     </section>
 
-    <section id="timeline" class="my-32">
+    <section id="timeline" class="my-16 lg:my-32">
       <Timeline />
     </section>
 
-    <section id="projects" class="my-32">
+    <section id="projects" class="my-16 lg:my-32">
       <Projects />
     </section>
 
-    <section id="blogs" class="my-32">
+    <section id="blogs" class="my-16 lg:my-32">
       <Blogs />
     </section>
 
@@ -85,9 +62,6 @@ export default {
   },
   computed: {
     ...mapGetters({ isTranslated: 'isTranslated' })
-  },
-  mounted() {
-    window.addEventListener('scroll', this.$refs.scrollTop.scrollListener)
   },
   destroyed() {
     this.$store.commit('ToggleIsTranslated')
